@@ -49,7 +49,7 @@
     "@types/node": "^26.6.12",
     "lefthook": "^2.3.3",
     "release-me-sh": "^0.12.3",
-    "rumdl": "^0.4.1",
+    "rumdl": "^0.4.3",
     "typescript": "^7.1.2"
   },
   "publishConfig": {
